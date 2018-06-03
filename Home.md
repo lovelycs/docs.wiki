@@ -7,7 +7,7 @@
 <h4>
   <span>浏览器环境</span>
 </h4>
-<img src="./images/timg.jpg">
+<img src="https://github.com/lovelycs/docs/blob/master/images/timg.jpg">
 <ol>
   <li>
     <span>在全局执行上下文中（在任何函数体外部），无论任何模式：<code>this</code>都指代window</span>
