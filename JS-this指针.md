@@ -18,7 +18,7 @@
 
 <p>
   <ac:image ac:height="250">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/1.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/1.png">
   </ac:image>
 </p>
 <h4>node环境</h4>
@@ -31,14 +31,14 @@
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="530">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/2.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/2.png">
     </ac:image>
   </span>
 </p>
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="506">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/3.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/3.png">
     </ac:image>
   </span>
 </p>
@@ -48,14 +48,14 @@
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="534">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/4.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/4.png">
     </ac:image>
   </span>
 </p>
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="324">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/5.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/5.png">
     </ac:image>
   </span>
 </p>
@@ -70,12 +70,12 @@
 </ul>
 <p>
   <ac:image ac:width="490">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/6.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/6.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="362">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/7.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/7.png">
   </ac:image>
 </p>
 <h3>this的指向</h3>
@@ -205,14 +205,14 @@ b();	// this => window / undefined
 <p>
   <span style="color: rgb(255,0,0);">
     <ac:image ac:width="750">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/8.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/8.png">
     </ac:image>
   </span>
 </p>
 <p>
   <span style="color: rgb(255,0,0);">
     <ac:image ac:width="655">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/9.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/9.png">
     </ac:image>
   </span>
 </p>
@@ -271,7 +271,7 @@ a = a.bind(d);
 <p>
   <span style="color: rgb(255,0,0);">
     <ac:image ac:width="635">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/10.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/10.png">
     </ac:image>
   </span>
 </p>
@@ -283,7 +283,7 @@ a = a.bind(d);
 <p>
   <span style="color: rgb(0,0,0);">
     <ac:image ac:width="655">
-      <img src="https://github.com/lovelycs/docs/blob/master/images/11.png">
+      <img src="https://github.com/lovelycs/docs/blob/master/images/this/11.png">
     </ac:image>
     <br/>
   </span>
@@ -318,12 +318,12 @@ function objectFactory() {
 <h4>举例</h4>
 <p>
   <ac:image ac:width="756">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/12.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/12.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="545">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/13.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/13.png">
   </ac:image>
 </p>
 <h3>箭头函数</h3>
@@ -410,12 +410,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:width="914">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/14.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/14.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:height="250">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/15.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/15.png">
   </ac:image>
 </p>
 <p>
@@ -423,12 +423,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:height="250">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/16.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/16.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:height="250">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/17.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/17.png">
   </ac:image>
 </p>
 <p>
@@ -436,12 +436,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:width="931">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/18.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/18.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="529">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/19.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/19.png">
   </ac:image>
 </p>
 <p>
@@ -449,12 +449,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:width="919">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/20.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/20.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:height="250">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/21.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/21.png">
   </ac:image>
 </p>
 <p>
@@ -462,12 +462,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:height="250">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/22.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/22.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="930">
-    <img src="https://github.com/lovelycs/docs/blob/master/images/23.png">
+    <img src="https://github.com/lovelycs/docs/blob/master/images/this/23.png">
   </ac:image>
 </p>
 <h3>DOM事件</h3>
