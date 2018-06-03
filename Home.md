@@ -227,10 +227,10 @@ b();	// this => window / undefined
     </span>
   </span>
 </p>
-<ac:structured-macro ac:macro-id="12146cee-bb2c-4314-a453-306da06bd40d" ac:name="code" ac:schema-version="1">
-  <ac:parameter ac:name="language">js</ac:parameter>
-  <ac:parameter ac:name="title">关于bind的this实现</ac:parameter>
-  <ac:plain-text-body><![CDATA[// 闭包原理
+
+```
+// 关于bind的this实现
+// 闭包原理
 function bind(){
     var __method = this, object = arguments[0] || '默认值';
     return function(){
@@ -259,8 +259,9 @@ a = a.bind(d);
 	}
 */
  
-// 所以，二次绑定是无法改变this指向的]]></ac:plain-text-body>
-</ac:structured-macro>
+// 所以，二次绑定是无法改变this指向的
+```
+
 <p>
   <span style="color: rgb(0,0,0);">
     <strong>
@@ -295,24 +296,25 @@ a = a.bind(d);
   <li>构造函数以此新对象为this，被调用</li>
   <li>最终返回对象，取决于构造函数的返回值是否为对象并且不等于null，是则返回构造函数的返回值，否则返回新对象。</li>
 </ol>
-<ac:structured-macro ac:macro-id="54ab8caa-cd5f-4058-afc0-29b8da577b01" ac:name="code" ac:schema-version="1">
-  <ac:parameter ac:name="language">js</ac:parameter>
-  <ac:parameter ac:name="title">关于new关键字生成对象的this实现</ac:parameter>
-  <ac:plain-text-body><![CDATA[function objectFactory() {
-	// 新建一个JS对象，
-    var obj = new Object();
-	// 使用第一个参数作为构造函数，其余为传参
-    var	Constructor = [].shift.call(arguments);
+
+```
+// 关于new关键字生成对象的this实现
+function objectFactory() {
+  // 新建一个JS对象，
+  var obj = new Object();
+  // 使用第一个参数作为构造函数，其余为传参
+  var Constructor = [].shift.call(arguments);
 	
-	// 原型链的性质
-    obj.__proto__ = Constructor.prototype;
-	// 使用新建的对象作为this指针，调用构造函数
-    var ret = Constructor.apply(obj, arguments);
+  // 原型链的性质
+  obj.__proto__ = Constructor.prototype;
+  // 使用新建的对象作为this指针，调用构造函数
+  var ret = Constructor.apply(obj, arguments);
  
-	// 最终，如果（构造函数的返回值为对象并且不为null），则返回此返回值；否则返回新建对象
-    return ret instanceof Object ? ret : obj;
-};]]></ac:plain-text-body>
-</ac:structured-macro>
+  // 最终，如果（构造函数的返回值为对象并且不为null），则返回此返回值；否则返回新建对象
+  return ret instanceof Object ? ret : obj;
+};
+```
+
 <h4>举例</h4>
 <p>
   <ac:image ac:width="756">
