@@ -1,5 +1,6 @@
 <p>参考文档：<a href="https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Operators/this">https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Operators/this</a>
 </p>
+<img src="https://github.com/lovelycs/docs/blob/master/images/timg.jpg">
 <p>
   <ac:structured-macro ac:macro-id="e1874148-3e8f-4cdf-b6d6-b7fa12e7f30f" ac:name="toc" ac:schema-version="1"/>
 </p>
@@ -7,7 +8,6 @@
 <h4>
   <span>浏览器环境</span>
 </h4>
-<img src="https://github.com/lovelycs/docs/blob/master/images/timg.jpg">
 <ol>
   <li>
     <span>在全局执行上下文中（在任何函数体外部），无论任何模式：<code>this</code>都指代window</span>
