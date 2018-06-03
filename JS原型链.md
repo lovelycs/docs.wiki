@@ -36,7 +36,11 @@ a.__proto__ === b.prototype  ? =>  a.__proto__.__proto__ === b.prototype ? =>�
 
 **对象赋值不会覆盖原型链上的属性，只会赋值给对象本身。（表达不准确，看代码说话）**
 
+<img src="https://github.com/lovelycs/docs/blob/master/images/prototype/1.png">
+
 ### 图解
+
+<img src="https://github.com/lovelycs/docs/blob/master/images/prototype/2.png">
 
 ## 示例（忽略）
 
