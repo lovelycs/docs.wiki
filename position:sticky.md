@@ -320,11 +320,11 @@ dd + dd {
 ### 兼容性
 MDN:
 
-
+<img src="https://github.com/lovelycs/docs/blob/master/images/positionSticky/1.png">
 
 caniuse:
 
-
+<img src="https://github.com/lovelycs/docs/blob/master/images/positionSticky/2.png">
 
 ## JS实现类似效果
 
