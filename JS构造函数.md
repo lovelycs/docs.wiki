@@ -12,9 +12,13 @@
 
 2. a.prototype.constructor 是（由a实例化出的）实例的构造函数
 
+<img src="https://github.com/lovelycs/docs/blob/master/images/constructor/1.png">
+
 ### 表现上
 
 新对象 = new(旧对象)；无论旧对象的constructor指向谁，新对象都是由旧对象构造而来。
+
+<img src="https://github.com/lovelycs/docs/blob/master/images/constructor/2.png">
 
 ### 总结
 
