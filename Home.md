@@ -138,38 +138,38 @@
 <h4>
   <strong>举例</strong>
 </h4>
-<ac:structured-macro ac:macro-id="b1c195c8-55ce-4fbe-8219-2615abfbf251" ac:name="code" ac:schema-version="1">
-  <ac:parameter ac:name="language">js</ac:parameter>
-  <ac:plain-text-body><![CDATA[a.b = function c() {
-	console.log(this);
+
+```
+a.b = function c() {
+  console.log(this);
 };
  
 a.b();	// this => a
-c();	// this => window / undefined]]></ac:plain-text-body>
-</ac:structured-macro>
-<ac:structured-macro ac:macro-id="b460eeeb-d613-4f54-a5db-5ffcf79c832c" ac:name="code" ac:schema-version="1">
-  <ac:parameter ac:name="language">js</ac:parameter>
-  <ac:plain-text-body><![CDATA[function a() {
-	console.log(this);
-	function b() {
-		console.log(this);
-	}
-	b();
+c();	// this => window / undefined
+```
+
+```
+function a() {
+  console.log(this);
+  function b() {
+    console.log(this);
+  }
+  b();
 };
  
 a();	// 第一个this => window / undefined；第二个this => window / undefined；
  
 let c = { a };
-c.a();	// 第一个this => c；第二个this => window / undefined；]]></ac:plain-text-body>
-</ac:structured-macro>
-<ac:structured-macro ac:macro-id="62c9cac3-9393-486a-a614-1f838f985aa8" ac:name="code" ac:schema-version="1">
-  <ac:parameter ac:name="language">js</ac:parameter>
-  <ac:plain-text-body><![CDATA[let b;
+c.a();	// 第一个this => c；第二个this => window / undefined;
+```
+
+```
+let b;
 function a() {
-	console.log(this);
-	b = function () {
-		console.log(this);
-	}
+  console.log(this);
+  b = function () {
+    console.log(this);
+  }
 };
  
 a();	// this => window / undefined
@@ -177,8 +177,9 @@ b();	// this => window / undefined
  
 let c = { a };
 c.a();	// this => c
-b();	// this => window / undefined]]></ac:plain-text-body>
-</ac:structured-macro>
+b();	// this => window / undefined
+```
+
 <h3>显式指定this时</h3>
 <p>函数.apply / .call / .bind</p>
 <p>
