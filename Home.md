@@ -1,6 +1,6 @@
 <p>参考文档：<a href="https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Operators/this">https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Operators/this</a>
 </p>
-<img src="https://github.com/lovelycs/docs/blob/master/images/timg.jpg">
+
 <p>
   <ac:structured-macro ac:macro-id="e1874148-3e8f-4cdf-b6d6-b7fa12e7f30f" ac:name="toc" ac:schema-version="1"/>
 </p>
@@ -18,7 +18,7 @@
 
 <p>
   <ac:image ac:height="250">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 上午11.28.54.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/1.png">
   </ac:image>
 </p>
 <h4>node环境</h4>
@@ -31,14 +31,14 @@
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="530">
-      <ri:attachment ri:filename="屏幕快照 2018-01-18 上午11.00.41.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/2.png">
     </ac:image>
   </span>
 </p>
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="506">
-      <ri:attachment ri:filename="屏幕快照 2018-01-18 上午11.00.18.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/3.png">
     </ac:image>
   </span>
 </p>
@@ -48,14 +48,14 @@
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="534">
-      <ri:attachment ri:filename="屏幕快照 2018-01-18 上午10.57.41.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/4.png">
     </ac:image>
   </span>
 </p>
 <p>
   <span style="color: rgb(128,128,128);">
     <ac:image ac:width="324">
-      <ri:attachment ri:filename="屏幕快照 2018-01-18 上午10.56.30.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/5.png">
     </ac:image>
   </span>
 </p>
@@ -70,12 +70,12 @@
 </ul>
 <p>
   <ac:image ac:width="490">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 上午11.25.59.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/6.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="362">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 上午11.26.13.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/7.png">
   </ac:image>
 </p>
 <h3>this的指向</h3>
@@ -205,14 +205,14 @@ b();	// this => window / undefined
 <p>
   <span style="color: rgb(255,0,0);">
     <ac:image ac:width="750">
-      <ri:attachment ri:filename="屏幕快照 2018-01-17 下午8.52.02.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/8.png">
     </ac:image>
   </span>
 </p>
 <p>
   <span style="color: rgb(255,0,0);">
     <ac:image ac:width="655">
-      <ri:attachment ri:filename="屏幕快照 2018-01-17 下午8.52.22.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/9.png">
     </ac:image>
   </span>
 </p>
@@ -271,7 +271,7 @@ a = a.bind(d);
 <p>
   <span style="color: rgb(255,0,0);">
     <ac:image ac:width="635">
-      <ri:attachment ri:filename="屏幕快照 2018-01-18 上午10.37.10.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/10.png">
     </ac:image>
   </span>
 </p>
@@ -283,7 +283,7 @@ a = a.bind(d);
 <p>
   <span style="color: rgb(0,0,0);">
     <ac:image ac:width="655">
-      <ri:attachment ri:filename="屏幕快照 2018-01-17 下午9.05.35.png"/>
+      <img src="https://github.com/lovelycs/docs/blob/master/images/11.png">
     </ac:image>
     <br/>
   </span>
@@ -318,12 +318,12 @@ function objectFactory() {
 <h4>举例</h4>
 <p>
   <ac:image ac:width="756">
-    <ri:attachment ri:filename="屏幕快照 2018-01-16 下午8.04.22.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/12.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="545">
-    <ri:attachment ri:filename="屏幕快照 2018-01-16 下午8.30.47.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/13.png">
   </ac:image>
 </p>
 <h3>箭头函数</h3>
@@ -410,12 +410,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:width="914">
-    <ri:attachment ri:filename="屏幕快照 2018-01-22 下午7.16.54.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/14.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:height="250">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 下午8.13.44.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/15.png">
   </ac:image>
 </p>
 <p>
@@ -423,12 +423,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:height="250">
-    <ri:attachment ri:filename="屏幕快照 2018-01-22 下午7.14.51.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/16.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:height="250">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 下午8.16.06.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/17.png">
   </ac:image>
 </p>
 <p>
@@ -436,12 +436,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:width="931">
-    <ri:attachment ri:filename="屏幕快照 2018-01-22 下午7.17.46.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/18.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="529">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 下午9.21.38.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/19.png">
   </ac:image>
 </p>
 <p>
@@ -449,12 +449,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:width="919">
-    <ri:attachment ri:filename="屏幕快照 2018-01-22 下午7.18.20.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/20.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:height="250">
-    <ri:attachment ri:filename="屏幕快照 2018-01-18 下午9.24.02.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/21.png">
   </ac:image>
 </p>
 <p>
@@ -462,12 +462,12 @@ function objectFactory() {
 </p>
 <p>
   <ac:image ac:height="250">
-    <ri:attachment ri:filename="屏幕快照 2018-01-22 下午7.10.44.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/22.png">
   </ac:image>
 </p>
 <p>
   <ac:image ac:width="930">
-    <ri:attachment ri:filename="屏幕快照 2018-01-22 下午7.15.41.png"/>
+    <img src="https://github.com/lovelycs/docs/blob/master/images/23.png">
   </ac:image>
 </p>
 <h3>DOM事件</h3>
