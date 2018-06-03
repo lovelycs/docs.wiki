@@ -15,7 +15,7 @@ https://juejin.im/entry/5912bc79128fe10058695526
 
 具体实现有3种方式。
 
-
+<img src="https://github.com/lovelycs/docs/blob/master/images/webWakeupApp/1.png">
 
 **【注意】微信有白名单限制，只有白名单内的app才能通过微信浏览器唤醒。**
 
