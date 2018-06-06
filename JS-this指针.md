@@ -84,8 +84,6 @@
 <ul>
   <li>作为对象的方法调用，就指向调用对象。同样的概念，适用于：</li>
 </ul>
-<ol>
-  <li style="list-style-type: none;background-image: none;">
     <ol>
       <li>
         <span style="color: rgb(0,0,0);">原型链中的this，如 Object<span class="token punctuation" style="font-family: monospace;">.</span>
@@ -99,8 +97,6 @@
         <span style="color: rgb(0,0,0);">getter 和 setter 中的 this。</span>
       </li>
     </ol>
-  </li>
-</ol>
 <ul>
   <li>没有调用对象，就指向默认值（<span style="color: rgb(128,128,128);">默认值的定义请看</span>
     <span style="color: rgb(0,51,102);">this的默认值</span>）</li>
@@ -108,17 +104,11 @@
     </span>）</li>
   <li>通过 apply 或 call 或 bind 函数，可以改变 this 的指向</li>
 </ul>
-<ol>
-  <li style="list-style-type: none;background-image: none;">
     <ol>
       <li>
         <span class="toc-item-body">
           <span style="color: rgb(128,128,128);">bind使用的特殊情况，详情请看</span>
-          <span style="color: rgb(0,51,102);">
-            <a class="toc-link" href="https://wiki.sankuai.com/pages/viewpage.action?pageId=1309393979#JSthis%E6%8C%87%E9%92%88-%E4%BD%BF%E7%94%A8bind%E7%94%9F%E6%88%90%E7%9A%84%E5%87%BD%E6%95%B0%EF%BC%8Cthis%E5%B0%86%E8%A2%AB%E6%B0%B8%E8%BF%9C%E7%BB%91%E5%AE%9A%E5%9C%A8%E8%BF%99%E4%B8%AA%E5%87%BD%E6%95%B0%E4%B8%8A%EF%BC%8C%E4%B8%8D%E4%BC%9A%E5%86%8D%E5%8F%98%E6%9B%B4%E3%80%82">
-              <span style="color: rgb(0,51,102);">使用bind生成的函数，this将被永远绑定在这个函数上，不会再变更</span>
-            </a>
-          </span>
+          <span style="color: rgb(0,51,102);">使用bind生成的函数，this将被永远绑定在这个函数上，不会再变更</span>
         </span>
       </li>
       <li>
@@ -126,8 +116,6 @@
         <span class="toc-item-body" style="color: rgb(0,51,102);">箭头函数</span>
       </li>
     </ol>
-  </li>
-</ol>
 <h4>
   <strong>总结</strong>
 </h4>
