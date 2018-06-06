@@ -6,7 +6,7 @@
 
 **总结：由__proto__指针构成的整个链条，被称为原型链（这样好理解）。** （对象.prototype被叫做对象的原型对象，不知道为什么要这么叫，怪怪的）
 
-1. **原型链的尽头是Object.prototype。** 所有对象均从Object.prototype继承属性。
+1. **原型链的尽头是Object。** 所有对象均从Object.prototype继承属性。
 
 2. **只有函数才有prototype属性。** （创建函数被自动添加prototype属性，为一个带有constructor的对象）。
 
