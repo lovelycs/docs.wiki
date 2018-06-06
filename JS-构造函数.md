@@ -8,7 +8,7 @@
 
 ### 理论上
 
-1. a.__proto__.constructor 是a的构造函数
+1. a.\_\_proto\_\_.constructor 是a的构造函数
 
 2. a.prototype.constructor 是（由a实例化出的）实例的构造函数
 
