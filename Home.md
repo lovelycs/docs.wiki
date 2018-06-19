@@ -13,22 +13,26 @@ https://www.w3.org/2017/Talks/0916-imweb/
 
 https://github.com/folktale/data.task/blob/master/README.md
 https://zhuanlan.zhihu.com/p/21834559
-https://msdn.microsoft.com/zh-cn/library/bzt2dkta(v=vs.94).aspx
 
 http://www.runoob.com/nodejs/nodejs-http-server.html
 https://webpack.docschina.org/concepts/
 https://webpack.js.org/
+https://numbbbbb.gitbooks.io/-the-swift-programming-language-/content/chapter2/21_Protocols.html
+https://mochajs.org/
 
 https://www.404forest.com/2017/06/28/modern-web-development-tech-analysis-data-reactivity-system/
 
-https://numbbbbb.gitbooks.io/-the-swift-programming-language-/content/chapter2/21_Protocols.html
-
-https://segmentfault.com/a/1190000000317146
-https://mochajs.org/
 http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html
 https://blog.csdn.net/violetjack0808/article/details/73740395
 https://www.jianshu.com/p/a515fbbdd1b2
-https://www.tuicool.com/articles/qiae2yb
+
+
+
+
+
+
+
+
 
 https://www.tuicool.com/articles/E3EnQnb
 https://aotu.io/notes/2016/07/19/A-little-exploration-of-front-end-engineering/index.html
