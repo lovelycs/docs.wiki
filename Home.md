@@ -10,11 +10,7 @@ chrome://inspect/#devices
 http://www.alloyteam.com/
 https://github.com/Kristories/awesome-guidelines
 https://www.w3.org/2017/Talks/0916-imweb/
-https://zcfy.cc/article/how-javascript-works-memory-management-how-to-handle-4-common-memory-leaks-4211.html
-https://zhuanlan.zhihu.com/p/20139834?columnSlug=FrontendMagazine
-https://www.ibm.com/developerworks/cn/web/1112_sunch_webworker/index.html
-https://www.jianshu.com/p/12b9f73c5a4f#
-https://www.404forest.com/2017/07/18/how-javascript-actually-works-eventloop-and-uirendering/#1-%E5%BC%95%E5%AD%90%EF%BC%9A%E9%82%A3%E4%BA%9B%E3%80%8E%E5%BB%B6%E8%BF%9F%E3%80%8F%E6%89%A7%E8%A1%8C%E7%9A%84%E5%87%BD%E6%95%B0%E4%BB%AC
+
 https://github.com/folktale/data.task/blob/master/README.md
 https://zhuanlan.zhihu.com/p/21834559
 https://msdn.microsoft.com/zh-cn/library/bzt2dkta(v=vs.94).aspx
