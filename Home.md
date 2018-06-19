@@ -11,17 +11,13 @@ http://www.alloyteam.com/
 https://github.com/Kristories/awesome-guidelines
 https://www.w3.org/2017/Talks/0916-imweb/
 
+## task实践
 https://github.com/folktale/data.task/blob/master/README.md
 https://zhuanlan.zhihu.com/p/21834559
 
+## 文档
 http://www.runoob.com/nodejs/nodejs-http-server.html
 https://webpack.docschina.org/concepts/
 https://webpack.js.org/
 https://numbbbbb.gitbooks.io/-the-swift-programming-language-/content/chapter2/21_Protocols.html
 https://mochajs.org/
-
-https://www.404forest.com/2017/06/28/modern-web-development-tech-analysis-data-reactivity-system/
-
-http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html
-https://blog.csdn.net/violetjack0808/article/details/73740395
-https://www.jianshu.com/p/a515fbbdd1b2
