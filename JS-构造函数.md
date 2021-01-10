@@ -57,3 +57,31 @@ console.log(a.a)
 
 // 结果：A
 ``` 
+
+**三、使用 protorype 实现 class 继承**
+```javascript
+function Animal() {
+this.a = 'a';
+this.play = [1, 2, 3];
+}
+Animal.__proto__.c = 'c';
+
+function Cat() {
+Animal.call(this);
+this.b = 'b';
+};
+
+Cat.prototype = Animal.__proto__;
+// Cat.prototype = Object.create(Animal);
+// Cat.prototype.constructor = Cat;
+
+let cat1 = new Cat();
+let cat2 = new Cat();
+
+console.log(cat1.a)
+console.log(cat1.b)
+console.log(cat1.c)
+console.log(cat1.play)
+cat1.play.push(4)
+console.log(cat1.play, cat2.play)
+```
