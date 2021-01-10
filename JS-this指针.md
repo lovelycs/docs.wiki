@@ -461,3 +461,46 @@ function objectFactory() {
 <h3>DOM事件</h3>
 <p>自己看文档吧，讲起来没意思。</p>
 <p>参照参考文档中的：作为一个dom事件处理函数、作为一个内联事件处理函数。</p>
+
+### 练习
+
+**一**
+
+```javascript
+window.a = 'windowA'
+function printA() { 
+    console.log(this.a) 
+     let printA1 = () => { console.log(this.a) }
+    printA1();
+}
+let b = { 
+  a: 'bA',
+  c: printA,
+}
+let d = b.c
+
+printA()
+b.c()
+d()
+
+// 结果：windowA, windowA, bA, bA, windowA, windowA
+```
+
+**二**
+
+```javascript
+window.a = 'windowA'
+let b = { 
+  a: 'bA',
+  c: () => { console.log(this.a) },
+}
+
+b.c()
+
+// 结果：windowA
+
+// 如果通过 .call 调用呢
+b.c.call(b)
+
+// 结果：windowA
+```
