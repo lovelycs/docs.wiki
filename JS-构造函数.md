@@ -29,3 +29,31 @@
 **我们需要做的则是，尽可能的使理论和表现保持一致。**
 
 **具体的，可以看this指针这一章，讲述的更加明白。**
+
+### 练习
+
+**一**
+
+```javascript
+function A() {}
+Object.prototype.a = 'B'
+A.prototype.a = 'C'
+let a = new A()
+
+console.log(A.a)
+console.log(a.a)
+
+// 结果：B，C
+``` 
+
+**二**
+
+```javascript
+function A() { return { a: 'A’ } }
+Object.prototype.a = ‘B'
+A.prototype.a = 'C'
+let a = new A()
+console.log(a.a)
+
+// 结果：A
+``` 
