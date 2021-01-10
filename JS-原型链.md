@@ -46,7 +46,7 @@ a.__proto__ === b.prototype  ? =>  a.__proto__.__proto__ === b.prototype ? =>�
 
 **只有函数才有prototype属性**
 
-```
+```javascript
 let a = {};
 let b = new Object();
 let c = function () {}
@@ -60,7 +60,7 @@ let d = Object.creat(a);
 
 **创建函数被自动添加prototype属性**
 
-```
+```javascript
 let c = function () {}
 let e = new c();
 
@@ -72,7 +72,7 @@ let e = new c();
 
 **实例（e）设置自己的__proto__指向其构造函数（c）的prototype。**
 
-```
+```javascript
 // 即，表现为：实例（e）拥有构造函数（c）prototype的所有属性和方法。
 
 let c = function () {}
@@ -86,3 +86,38 @@ let f = Object.create(e);
 从而表现：函数（c）创建而来的对象（d），拥有prototype；从对象（d）创建而来的对象（f），没有prototype。
 
 即，从什么类型创建的对象拥有什么类型的特质。
+
+```javascript
+Function.prototype.a = () => { console.log(1); }
+Object.prototype.b = () => { console.log(2); }
+ function A() {}    
+const a = new A(); 
+a.a(); 
+a.b(); 
+A.a(); 
+A.b();
+
+// 结果：a.a is not a Function; 2; 1; 2;
+
+// Function.__proto__ === Object.prototype
+// A.__proto__ === Function.prototype
+// A.prototype === {constructor: f}(新创建的)
+// {constructor: f}.__proto__ === Object.prototype
+// a.__proto__ === A.prototype
+```
+
+```javascript
+function A() { } 
+A.prototype.n = 0; 
+A.prototype.add = function () { this.n += 1; return this.n } 
+const a = new A(); 
+const b = new A(); 
+a.add(); 
+console.log(b.add())
+
+
+// 结果：1
+
+// this.n 取值：最初对象本身上没有值，取到原型链上的值；
+// this.n 赋值: 会赋值给对象本身，不会修改原型链上的值；
+```
